@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Nicolas Alves de Oliveira. Projetos de desenvolvimento, automação, dados e inteligência artificial.">
+  <meta name="theme-color" content="#111322">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nicolas Alves de Oliveira | Portfólio">
+  <meta property="og:description" content="Do suporte ao desenvolvimento. Conheça meus projetos de automação, aplicações e inteligência artificial.">
+  <title>Nicolas Alves de Oliveira | Desenvolvimento e automação</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header" id="inicio">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Nicolas Alves, início"><span class="monogram" aria-hidden="true">N<span>.</span></span><span>Nicolas <b>Alves</b></span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#ferramentas">Ferramentas</a>
+      </nav>
+      <a class="button header-contact" href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero wrap" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Desenvolvimento / Automação / IA</p>
+        <h1 id="titulo">Nicolas Alves<br><em>de Oliveira<span>.</span></em></h1>
+        <p class="hero-intro">Comecei na TI resolvendo problemas de suporte. O primeiro script me mostrou que eu podia melhorar o jeito de trabalhar. Hoje desenvolvo automações e aplicações e exploro como a IA pode ajudar em tarefas reais.</p>
+        <div class="actions">
+          <a class="button primary" href="#projetos">Conhecer meus projetos</a>
+          <a class="button secondary" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-frame">
+          <img src="./assets/nicolas.webp" width="844" height="1500" alt="Nicolas Alves de Oliveira, de óculos e blazer azul" fetchpriority="high">
+        </div>
+        <figcaption><span class="caption-dot"></span> Analista de Desenvolvimento <span class="place">São Paulo, SP</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="projects band" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span> Projetos</p><h2 id="projetos-titulo">O que eu construí<span>.</span></h2></div>
+          <p>Uma seleção dos scripts, fluxos e aplicações que desenvolvi ou ajudei a colocar de pé.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
+          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="automacao" aria-pressed="false">Automação</button>
+          <button type="button" data-filter="aplicacoes" aria-pressed="false">Aplicações</button>
+          <button type="button" data-filter="integracoes" aria-pressed="false">Dados e integrações</button>
+          <button type="button" data-filter="ia" aria-pressed="false">IA aplicada</button>
+          <button type="button" data-filter="scripts" aria-pressed="false">Primeiros scripts</button>
+        </div>
+        <p class="sr-only" id="resultado-projetos" role="status"></p>
+        <div class="project-grid">
+          <article class="project featured" data-category="automacao integracoes">
+            <div class="feature-copy">
+              <p class="card-label"><span></span> Caso em destaque · Automação</p>
+              <h3>Atualização de dados logísticos</h3>
+              <p>Participei de uma automação que atualiza planilhas, relatórios e comunicações de uma rotina de acompanhamento de entregas.</p>
+              <ul class="tags"><li>Power Automate</li><li>Excel</li><li>Power BI</li></ul>
+            </div>
+            <div class="measurement">
+              <p class="measurement-title">Tempo observado na execução</p>
+              <div class="times">
+                <div><span>Processo manual</span><strong>3 <small>h</small></strong></div>
+                <span class="connector" aria-hidden="true"></span>
+                <div><span>Com automação</span><strong>2 <small>min</small></strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="project" data-category="automacao">
+            <p class="card-label"><span></span> Automação</p>
+            <h3>Rotinas com Power Automate</h3>
+            <p class="card-description">Criei fluxos em nuvem e em máquina para reduzir etapas manuais em relatórios, avisos e tarefas operacionais.</p>
+            <ul class="tags"><li>Power Automate</li><li>RPA</li></ul>
+          </article>
+          <article class="project" data-category="integracoes">
+            <p class="card-label"><span></span> Dados e integrações</p>
+            <h3>Relatórios com dados do ERP</h3>
+            <p class="card-description">Trabalhei em rotinas de faturamento e acompanhamento de pedidos, conectando informações do ERP a relatórios e planilhas.</p>
+            <ul class="tags"><li>TOTVS Datasul</li><li>Power BI</li></ul>
+          </article>
+          <article class="project" data-category="automacao">
+            <p class="card-label"><span></span> Automação</p>
+            <h3>Fluxos no Fluig</h3>
+            <p class="card-description">Desenvolvi fluxos, subfluxos e ajustes em processos de solicitações, amostras e documentação técnica.</p>
+            <ul class="tags"><li>Fluig</li><li>JavaScript</li><li>HTML</li></ul>
+          </article>
+          <article class="project" data-category="aplicacoes">
+            <p class="card-label"><span></span> Aplicações</p>
+            <h3>Calculadoras para técnicos</h3>
+            <p class="card-description">Desenvolvi o novo aplicativo e os módulos de cálculo para substituir uma ferramenta anterior e reunir consultas e cálculos técnicos.</p>
+            <ul class="tags"><li>Aplicação web</li><li>Módulos de cálculo</li></ul>
+          </article>
+          <article class="project" data-category="aplicacoes">
+            <p class="card-label"><span></span> Aplicações</p>
+            <h3>Plataforma de help desk</h3>
+            <p class="card-description">Desenvolvi uma solução para centralizar chamados, aprovações e acompanhamento de serviços internos.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li></ul>
+          </article>
+          <article class="project" data-category="aplicacoes ia">
+            <p class="card-label"><span></span> Aplicações · IA</p>
+            <h3>Plataforma de atendimento</h3>
+            <p class="card-description">Atuei no desenho funcional, nos testes de API e nas integrações de atendimento, incluindo o encaminhamento do assistente para atendimento humano.</p>
+            <ul class="tags"><li>APIs</li><li>Atendimento humano</li></ul>
+          </article>
+          <article class="project" data-category="aplicacoes ia">
+            <p class="card-label"><span></span> Aplicações · IA</p>
+            <h3>Biblioteca para Microsoft 365 Copilot</h3>
+            <p class="card-description">Desenvolvi um protótipo para organizar guias, modelos e skills, com pesquisa, filtros e favoritos.</p>
+            <ul class="tags"><li>Microsoft 365 Copilot</li><li>Markdown</li></ul>
+          </article>
+          <article class="project" data-category="aplicacoes">
+            <p class="card-label"><span></span> Aplicações</p>
+            <h3>Plataforma de comunicação interna</h3>
+            <p class="card-description">Trabalhei em um projeto para reunir comunicados e facilitar o acesso a informações internas.</p>
+            <ul class="tags"><li>Comunicação interna</li></ul>
+          </article>
+          <article class="project" data-category="aplicacoes">
+            <p class="card-label"><span></span> Aplicações</p>
+            <h3>Gestão de demandas</h3>
+            <p class="card-description">Trabalhei em uma iniciativa voltada à organização e ao acompanhamento de demandas.</p>
+            <ul class="tags"><li>Gestão de demandas</li></ul>
+          </article>
+          <article class="project" data-category="ia">
+            <p class="card-label"><span></span> IA aplicada</p>
+            <h3>Relatório gerencial com IA</h3>
+            <p class="card-description">Trabalhei em uma rotina que reúne informações e indicadores e usa IA para apoiar a elaboração de um relatório mensal.</p>
+            <ul class="tags"><li>RPA</li><li>APIs</li><li>IA</li></ul>
+          </article>
+          <article class="project" data-category="ia">
+            <p class="card-label"><span></span> IA aplicada</p>
+            <h3>Assistente de IA local</h3>
+            <p class="card-description">Experimentei modelos executados no próprio computador para explorar aplicações de um assistente local.</p>
+            <ul class="tags"><li>Ollama</li><li>Modelos locais</li></ul>
+          </article>
+          <article class="project" data-category="scripts">
+            <p class="card-label"><span></span> Primeiros scripts</p>
+            <h3>Preparação de computadores</h3>
+            <p class="card-description">Criei o CONFIG.bat para reunir tarefas como instalação de programas, atualização do Windows e configuração de máquinas.</p>
+            <ul class="tags"><li>BAT</li><li>Windows</li></ul>
+          </article>
+          <article class="project" data-category="scripts">
+            <p class="card-label"><span></span> Primeiros scripts</p>
+            <h3>Mapeamento de pastas de rede</h3>
+            <p class="card-description">Criei um script para disponibilizar pastas de rede durante o login dos usuários.</p>
+            <ul class="tags"><li>VBS</li><li>Windows</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap career" id="trajetoria" aria-labelledby="trajetoria-titulo">
+      <div class="career-intro">
+        <p class="eyebrow"><span></span> Trajetória</p>
+        <h2 id="trajetoria-titulo">Da logística<br>à tecnologia<span>.</span></h2>
+        <p>Entrei na Montana em 2021 e passei para a TI em 2022. Conhecer de perto o trabalho das equipes ainda é meu ponto de partida quando construo uma solução.</p>
+      </div>
+      <ol class="timeline">
+        <li><p class="period">fev 2021 – abr 2022</p><h3>Aprendiz de Logística</h3><p>Meu primeiro trabalho na Montana Química foi na área de logística, antes de entrar na TI.</p></li>
+        <li><p class="period">mai 2022 – dez 2023</p><h3>Estagiário de TI</h3><p>Entrei na TI pelo suporte e pela infraestrutura. Comecei a escrever scripts para facilitar tarefas de configuração de máquinas.</p></li>
+        <li><p class="period">dez 2023 – fev 2025</p><h3>Auxiliar de TI</h3><p>Em março de 2024, iniciei minhas atividades de desenvolvimento. Passei a criar fluxos no Fluig e a trabalhar com Power Automate.</p></li>
+        <li><p class="period">fev 2025 – out 2025</p><h3>Assistente de TI</h3><p>Ampliei meu trabalho com automações, relatórios e integrações com sistemas corporativos.</p></li>
+        <li class="current"><p class="period">out 2025 – atual</p><h3>Analista de Desenvolvimento</h3><p>Passei a trabalhar também em plataformas internas, aplicações de cálculo e experiências com inteligência artificial.</p></li>
+      </ol>
+    </section>
+
+    <section class="band stack" id="ferramentas" aria-labelledby="ferramentas-titulo">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow"><span></span> Tecnologias e ferramentas</p><h2 id="ferramentas-titulo">Com o que trabalho<span>.</span></h2></div></div>
+        <div class="stack-grid">
+          <article class="tool-card"><h3>Desenvolvimento e scripts</h3><p>Código para aplicações e rotinas do dia a dia.</p><ul class="tags"><li>Python</li><li>JavaScript</li><li>HTML</li><li>BAT</li><li>VBS</li></ul></article>
+          <article class="tool-card"><h3>Automação e processos</h3><p>Fluxos em nuvem, em máquina e em sistemas de processos.</p><ul class="tags"><li>Power Automate</li><li>Fluig</li></ul></article>
+          <article class="tool-card"><h3>Dados e integrações</h3><p>Consultas, indicadores e integração de sistemas. Tive contato com Progress no contexto do ERP.</p><ul class="tags"><li>SQL</li><li>APIs</li><li>Power BI</li><li>TOTVS Datasul</li><li>Progress</li></ul></article>
+          <article class="tool-card"><h3>Ferramentas de trabalho</h3><p>Ferramentas que uso para desenvolver, testar e consultar dados.</p><ul class="tags"><li>GitHub</li><li>VS Code</li><li>Postman</li><li>DBeaver</li></ul></article>
+          <article class="tool-card"><h3>Inteligência artificial</h3><p>Uso assistentes no trabalho e experimento modelos locais com Ollama.</p><ul class="tags"><li>Microsoft 365 Copilot</li><li>Codex</li><li>Claude</li><li>Ollama</li></ul></article>
+          <article class="tool-card"><h3>Infraestrutura</h3><p>A base da minha atuação com suporte e ambientes corporativos.</p><ul class="tags"><li>Windows</li><li>Microsoft Entra</li><li>Redes</li><li>Suporte técnico</li></ul></article>
+        </div>
+        <section class="github" aria-labelledby="github-titulo">
+          <div>
+            <h3 id="github-titulo">GitHub</h3>
+            <p>Dados de repositórios públicos, que representam uma parte do meu trabalho.</p>
+            <a class="button secondary" data-github-link hidden>Ver perfil no GitHub</a>
+          </div>
+          <div class="github-data">
+            <p id="github-state" role="status">Estatísticas públicas indisponíveis no momento.</p>
+            <dl id="github-stats" hidden><div><dt>Repositórios públicos</dt><dd id="repo-count"></dd></div></dl>
+            <div id="github-languages" hidden><h4>Linguagens nos repositórios recentes</h4><p id="language-scope"></p><ul id="language-list"></ul></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="wrap education" id="formacao" aria-labelledby="formacao-titulo">
+      <h2 id="formacao-titulo">Formação<span>.</span></h2>
+      <div class="education-grid">
+        <article><p class="period">jan 2022 – dez 2024</p><h3>Análise e Desenvolvimento de Sistemas</h3><p>Universidade Anhembi Morumbi</p></article>
+        <article><p class="period">fev 2025 – fev 2026</p><h3>Formação em Análise de Dados</h3><p>Xperiun</p></article>
+      </div>
+    </section>
+
+    <section class="contact band" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow"><span></span> Contato</p><h2 id="contato-titulo">Vamos conversar<span>?</span></h2><p>Você me encontra pelo LinkedIn.</p></div>
+        <div class="actions" id="contact-links"><a class="button primary" href="https://www.linkedin.com/in/noliveira-rpa/">LinkedIn</a><a class="button secondary" data-github-link hidden>GitHub</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Nicolas Alves de Oliveira</span><a href="#inicio">Voltar ao início</a></footer>
+</body>
+</html>

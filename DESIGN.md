@@ -7,3 +7,4 @@ Portfólio pessoal de Nicolas Alves de Oliveira. A primeira tela apresenta o ros
 - Retrato em moldura deslocada, filetes e pontos que conectam o caso logístico à linha do tempo.
 - Três colunas de projetos em telas largas, duas no tamanho intermediário e uma em telas estreitas. Estados selecionados, foco visível e redução de movimento.
 - Indicadores proporcionais somente para dados públicos de linguagens. Ferramentas e conhecimentos aparecem como etiquetas.
+- Ícones Uicons da Flaticon. Símbolos arredondados e marcas usam a mesma escala e o acento lavanda. O WhatsApp tem tratamento verde na seção de contato.

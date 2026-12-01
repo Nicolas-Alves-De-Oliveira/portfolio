@@ -26,6 +26,13 @@ filters.addEventListener("click", (event) => {
 });
 
 const settings = window.portfolioConfig ?? {};
+const whatsappNumber = String(settings.whatsappNumber ?? "").replace(/[\s()+-]/g, "");
+const whatsappLink = document.querySelector("[data-whatsapp-link]");
+if (/^[1-9]\d{7,14}$/.test(whatsappNumber)) {
+  whatsappLink.href = "https://wa.me/" + whatsappNumber;
+  whatsappLink.hidden = false;
+}
+
 for (const contact of settings.contacts ?? []) {
   if (!contact.label?.trim()) continue;
   try {

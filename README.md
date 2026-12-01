@@ -19,7 +19,7 @@ Abra [localhost:8080](http://127.0.0.1:8080/) no navegador. Também é possível
 | Apresentação, projetos, trajetória, ferramentas e formação | `index.html`. Os projetos ficam em `.project-grid`. Copie um card existente e use as categorias dos botões de filtro no atributo `data-category`. |
 | Foto | Substitua `assets/nicolas.webp` por um retrato público ou altere o caminho, o texto alternativo e as dimensões no elemento `img` em `index.html`. A foto atual foi editada para remover o fundo corporativo e o crachá. |
 | Perfil do GitHub | Preencha `githubUsername` em `config.js`. Use apenas o nome de usuário. |
-| Contato | O LinkedIn principal está em `index.html`. Adicione outros links voluntariamente em `contacts` no arquivo `config.js`. |
+| Contato | Edite o LinkedIn em `index.html`. Em `config.js`, altere `whatsappNumber` (país, DDD e número) e adicione outros links em `contacts`. |
 | Cores, fontes e espaçamento | Altere as variáveis no começo de `styles.css`. |
 
 A área do GitHub consulta a API pública sem autenticação quando entra na tela. Com uma conta configurada, mostra o total de repositórios públicos e a proporção de linguagens por volume de código em até seis repositórios próprios, públicos, ativos e recentes. Ela indica quantos retornaram dados. Sem conta ou com dados indisponíveis, o site segue legível e sem números fictícios.
@@ -36,3 +36,5 @@ Os registros de projetos internos foram descritos de forma genérica. Antes de p
 Os caminhos do site são relativos. A mesma estrutura funciona em `usuario.github.io` e `usuario.github.io/nome-do-repositorio/`. Consulte o [guia oficial do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 As fontes locais Barlow Condensed e DM Sans são distribuídas sob a SIL Open Font License. Consulte os arquivos de licença em `assets`.
+
+Ícones [Uicons da Flaticon](https://www.flaticon.com/uicons). O site inclui apenas os ícones usados. Consulte a licença da coleção em `assets/uicons-LICENSE.txt`.

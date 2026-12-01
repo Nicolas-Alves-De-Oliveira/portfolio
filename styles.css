@@ -152,3 +152,19 @@ nav a:hover,.footer a:hover{color:var(--accent)}
   .caption-dot,.card-label>span,.language-bar span{background:Highlight}
   .filters button[aria-pressed="true"]{outline:2px solid Highlight;outline-offset:-3px}
 }
+
+/* Uicons: rounded symbols and recognizable brands share the same visual treatment. */
+.ui-icon{display:inline-grid;place-items:center;width:1em;height:1em;flex:none}
+.ui-icon::before{display:block;font-size:1em;font-weight:400;font-style:normal;line-height:1}
+.tool-card h3{display:flex;align-items:center;gap:.65rem}
+.tool-mark{display:grid;place-items:center;width:2rem;height:2rem;flex:none;border:1px solid #4c4368;border-radius:.45rem;background:#2b2541;color:var(--accent);font-size:1.02rem}
+.tool-card .tags li{display:inline-flex;align-items:center;gap:.4rem;max-width:100%;min-height:1.7rem;padding-inline:.48rem .55rem}
+.tool-card .tags .ui-icon{color:var(--accent);font-size:.85rem}
+.social-link,.github .button{gap:.48rem}
+.social-link .ui-icon,.github .button .ui-icon{font-size:1.07rem}
+.whatsapp-link{background:#203631;color:#d1f5e9;border-color:#527668}
+.whatsapp-link:hover{background:#2c483f;border-color:var(--mint)}
+.footer-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+@media(forced-colors:active){
+  .whatsapp-link{border-color:ButtonText}
+}

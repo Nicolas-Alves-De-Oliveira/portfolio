@@ -1,0 +1,30 @@
+/* Uicons by Flaticon. See uicons-LICENSE.txt. */
+@font-face{font-family:"UIcons brands";src:url("./uicons-brands.woff2") format("woff2");font-display:block}
+.brand-icon::before{font-family:"UIcons brands"}
+.icon-github::before{content:"\f15d"}
+.icon-html5::before{content:"\f164"}
+.icon-js::before{content:"\f178"}
+.icon-linkedin::before{content:"\f17b"}
+.icon-microsoft::before{content:"\f185"}
+.icon-python::before{content:"\f19b"}
+.icon-whatsapp::before{content:"\f1d2"}
+.icon-windows::before{content:"\f1d4"}
+@font-face{font-family:"UIcons regular";src:url("./uicons-regular.woff2") format("woff2");font-display:block}
+.regular-icon::before{font-family:"UIcons regular"}
+.icon-api::before{content:"\f165"}
+.icon-brackets-curly::before{content:"\f2bf"}
+.icon-chart-histogram::before{content:"\f3a2"}
+.icon-code-branch::before{content:"\f482"}
+.icon-command::before{content:"\f498"}
+.icon-database::before{content:"\f525"}
+.icon-diagram-project::before{content:"\f540"}
+.icon-exchange-alt::before{content:"\f5e8"}
+.icon-headset::before{content:"\f794"}
+.icon-network::before{content:"\f9a1"}
+.icon-robot::before{content:"\fb61"}
+.icon-settings-sliders::before{content:"\fbd1"}
+.icon-shield-check::before{content:"\fbdb"}
+.icon-sparkles::before{content:"\fc84"}
+.icon-table-columns::before{content:"\fd3a"}
+.icon-terminal::before{content:"\fd78"}
+.icon-workflow::before{content:"\ff1f"}
